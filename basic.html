@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel = "stylesheet" href = "style.css" />
+     <link rel = "stylesheet" href = "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+<body>
+    <h1>hello world</h1>
+    <h2>hello world</h2>
+    <h3>hello world</h3>
+    <h4>hello world</h4>
+    <h5>hello world</h5>
+    <h6>hello world</h6>
+    <p>hello world</p>
+    <span>hello world</span>
+    <nav class = "navbar" id = "Navbar">
+    <div class = "nav-container">
+        <a href ="#" class = "nav-logo">Harsh.dev</a>
+        <ul class = "nav-links" id="Navlinks">
+            <li> <a href="#about" class="nav-link">About</a></li>
+            <li> <a href="#work" class="nav-link">Work</a></li>
+            <li> <a href="#skills" class="nav-link">Skills</a></li>
+            <li> <a href="index.html" class="nav-link">Index</a></li>
+        </ul>
+    </div>
+    </nav>
+    <!-- this is main section-->
+    <main>
+        <section class="hero" id="hero">
+            <div class="container">
+                <div calss="hero-grind">
+                    <div class="hero-content">
+                        <span class="hero-label">aspiring fullstack developer</span>
+                        <h1 class="hero-name"></h1>
+                        <p class="hero-tagline">
+                            Blending the raw warmth of artisanal design<br /> with the sharp precision of modern engineering. 
+                        </p>
+                        <div class="hero-action">
+                            <a href="#work" class="btn btn-primary">Explore work</a>
+                            <a href="#about" class="btn btn-secondary">Find Me</a>
+                        </div>
+                        
+                    </div>
+                    <div class="hero-image">
+                       <div class="photo-wrapper">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"width="500" height="500"
+                        alt="Professional developer photo"
+                        class="hero-photo"
+                        loading="lazy"
+                        />
+                        <img src="assets/chen-Qtu3hGinLF8-unsplash.jpg" width="500" height="500"
+                        alt="Professional developer photo"
+                        class="hero-photo"
+                        loading="lazy"
+                        />
+                        <div class="hero-badge">
+                            <span class="badge-number">01+</span>
+                            <span class="badge-text">years of passionate exploration in the digital craft space
+                            </span>
+                        </div>
+                       </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="about" id ="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                    <h2 class="section-heading">The magic of code</h2>
+                    <p>
+                        i view web develppment not just as a series of function, but as a digital
+                        alchemy - taking the raw element of logic and design to create experience that feel 
+                        tactical and intentional
+                    </p>     
+                    <p>
+                        Based on 
+                    </p>         
+                </div>
+                <div class ="tech-card">
+                    <h3 class ="tech-card-title">Technical expertise </h3>
+                    <ul class ="tech-list">
+                        <li><span class ="tech-icon"><i class="fa-brands fa-html5"></i></span>Html & css</li>
+                        <li><span class ="tech-icon"><i class="fa-brands fa-js"></i></span>javascript</li>
+                        <li><span class ="tech-icon"><i class="fa-brands fa-php"></i></span>PHP</li>
+                        <li><span class ="tech-icon"><i class="fa-brands fa-git"></i></span>git collaboration</li>
+                        <div class="tech-exploring">
+
+                            <span class="tech-exploring-label">
+                                currently looking for internship </span>
+                                <p class ="Exploring-tech"> AI and Datascience </p>
+                            </div>
+                            </ul>
+                </div>
+                </div>
+                </div>
+        </section>
+        <!---work section Starts-->
+        <section class ="work" id ="work">
+            <div class ="container">
+                <div class ="work-header">
+                    <h2 class ="section-heading-italic"> Selected work </h2>
+                    <p class ="heading-subheading"> A selection of technical exhibition showcasing problem-solving and architectural focus
+                         </p>
+                </div>  
+                <article class="Project-Card">
+                    <div class="project-image-wrapper">
+                        <img src = "assets/female-hand-typing-keyboard-laptop.jpg" width="500" height="500" alt="Project-image"
+                         class = "project-img"
+                        loading = "lazy"/>
+                    </div>
+                    <div class="Project-info">
+                        <span  class="project-type"> 6 month/fullstack</span>
+                        <h3 class="project-title">Task tracker</h3>
+                        <p class="project-description">
+                        a high-performance productive tool designed to manage the task of a team
+                        </p>
+                    </div>
+                    <div class ="Project-tag">
+                        <span class = "tag" React></span>
+                        <span class = "tag"css></span>
+                        <span class = "tag"Php></span>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class = "voyage-contact" id="contact">
+            <div class="container">
+                <div class="voyag-contact-grid">
+                    <div class="voyage">
+                        <h2 class = "section-heading-italic">Professional Voyage</h2>
+
+                    </div>
+                    <div class="Contact-form-wrapper">
+                        <h2 class="section-heading-italic">start a conversation</h2>
+                        <form class="contact form" id="Contact-form-novlidate">
+                            <div class="form-group">
+                                <label for="indentifyInput" class="Form-lable">Identify
+                            </label>
+                            <input
+                            type="text"
+                            id="indentifyInput"
+                            name="name"
+                            class="Form-input"
+                            placeholder="Your Name"
+                            required
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label form="CorrespondenceInput" class="Form-lable"
+                            >Correspondence</label>
+                            <input
+                            type="email"
+                            id="CorrespondenceInput"
+                            name="email"
+                            placeholder="Your email"
+                            class="Form-input"
+                            required
+                            />
+                            <div class="form-group">
+                                <label for="intentInput" class="Form-lable">Intent</label>
+                                <textarea name="message"
+                                class="Form-input form-textarea"
+                                id="intentInput"
+                                placeholder="Tell me about yourself"
+                                rows="a"
+                                required
+                                ></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">
+                                send message
+                            </button>
+                        </div>
+                        </form>
+                    </div>
+                </div>
+            </div> 
+         </section>
+         <!--- Footer section -->
+         <footer class="site-footer">
+            <div class="container">
+                <div class="footer-social">
+                    <a href="mailto:abc@gmail.com"
+                    class="social-link"
+                    aria-label="send email"
+                    >
+                        <span class="social-icon"><i class="fa-regular fa-envelope"></i></span>
+                        <span class="social-text">email</span>
+                    </a>
+                    <a href="https://github.com/"
+                    class="social-link"
+                    aria-label="Github"
+                    >
+                        <span class="social-icon"><i class="fa-brands fa-github"></i></span>
+                        <span class="social-text">github</span>
+
+                    </a>
+                    <a href="https://np.linkedin.com/"
+                    class="social-link"
+                    aria-label="Linkedin"
+                    >
+                        <span class="social-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+                        <span class="social-text">linkedin</span>
+
+                    </a>
+                </div>
+            </div>
+         </footer>
+    </main>
+</body>
+</html>
